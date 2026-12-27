@@ -1,0 +1,15 @@
+{
+  "item.swaggermod.radium": "Radium",
+  "item.swaggermod.glognut": "Thorn Glognut",
+  "itemGroup.swaggermod": "Example Mod Tab",
+  "block.swaggermod.example_block": "Example Block",
+  "item.swaggermod.example_item": "Example Item",
+
+  "swaggermod.configuration.title": "Example Mod Configs",
+  "swaggermod.configuration.section.swaggermod.common.toml": "Example Mod Configs",
+  "swaggermod.configuration.section.swaggermod.common.toml.title": "Example Mod Configs",
+  "swaggermod.configuration.items": "Item List",
+  "swaggermod.configuration.logDirtBlock": "Log Dirt Block",
+  "swaggermod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "swaggermod.configuration.magicNumber": "Magic Number"
+}

@@ -1,5 +1,6 @@
 package net.snobby55.swaggermod;
 
+import net.snobby55.swaggermod.item.ModItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -51,6 +52,8 @@ public class SwaggerMod {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+        ModItems.register(modEventBus);
+
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
@@ -64,7 +67,10 @@ public class SwaggerMod {
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-
+        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.RADIUM);
+            event.accept(ModItems.GLOGNUT);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
