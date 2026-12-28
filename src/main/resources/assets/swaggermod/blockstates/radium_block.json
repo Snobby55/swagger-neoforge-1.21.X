@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "swaggermod:block/radium_block"
+    }
+  }
+}

@@ -1,5 +1,6 @@
 package net.snobby55.swaggermod.item;
 
+import net.minecraft.world.food.Foods;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
