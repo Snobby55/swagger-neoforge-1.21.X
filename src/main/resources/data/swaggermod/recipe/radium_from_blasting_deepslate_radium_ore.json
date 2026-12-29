@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.55,
+  "group": "radium",
+  "ingredient": {
+    "item": "swaggermod:deepslate_radium_ore"
+  },
+  "result": {
+    "id": "swaggermod:radium"
+  }
+}

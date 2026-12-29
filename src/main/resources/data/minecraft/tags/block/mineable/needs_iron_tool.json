@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "swaggermod:radium_ore",
+    "swaggermod:radium_block",
+    "swaggermod:deepslate_radium_ore"
+  ]
+}

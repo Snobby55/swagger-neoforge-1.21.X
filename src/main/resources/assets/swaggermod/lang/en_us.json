@@ -3,6 +3,11 @@
   "item.swaggermod.glognut": "Thorn Glognut",
 
   "block.swaggermod.radium_block": "Block of Radium",
+  "block.swaggermod.radium_ore": "Radium Ore",
+  "block.swaggermod.deepslate_radium_ore": "Deepslate Radium Ore",
+
+  "creativetab.swaggermod.swagger_items": "Swagger Items",
+  "creativetab.swaggermod.swagger_blocks": "Swagger Blocks",
 
   "itemGroup.swaggermod": "Example Mod Tab",
   "block.swaggermod.example_block": "Example Block",

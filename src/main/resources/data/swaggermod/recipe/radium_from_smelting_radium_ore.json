@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.55,
+  "group": "radium",
+  "ingredient": {
+    "item": "swaggermod:radium_ore"
+  },
+  "result": {
+    "id": "swaggermod:radium"
+  }
+}

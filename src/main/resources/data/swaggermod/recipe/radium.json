@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "swaggermod:radium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "swaggermod:radium"
+  }
+}

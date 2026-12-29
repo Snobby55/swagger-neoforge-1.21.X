@@ -1,0 +1,9 @@
+{
+  "asset_name": "radium",
+  "description": {
+    "color": "#5FCC21",
+    "translate": "trim_material.swaggermod.radium"
+  },
+  "ingredient": "swaggermod:radium",
+  "item_model_index": 1.1
+}

@@ -1,6 +1,7 @@
 package net.snobby55.swaggermod;
 
 import net.snobby55.swaggermod.block.ModBlocks;
+import net.snobby55.swaggermod.item.ModCreativeModeTabs;
 import net.snobby55.swaggermod.item.ModItems;
 import org.slf4j.Logger;
 
@@ -53,6 +54,8 @@ public class SwaggerMod {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+        ModCreativeModeTabs.register(modEventBus);
+
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
 
@@ -83,6 +86,7 @@ public class SwaggerMod {
 
         if(event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
             event.accept(ModBlocks.RADIUM_ORE);
+            event.accept(ModBlocks.DEEPSLATE_RADIUM_ORE);
         }
     }
 
