@@ -6,6 +6,8 @@
   "block.swaggermod.radium_ore": "Radium Ore",
   "block.swaggermod.deepslate_radium_ore": "Deepslate Radium Ore",
 
+  "trim_material.swaggermod.radium" : "Radium Material",
+
   "creativetab.swaggermod.swagger_items": "Swagger Items",
   "creativetab.swaggermod.swagger_blocks": "Swagger Blocks",
 
