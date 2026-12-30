@@ -2,7 +2,7 @@
   "type": "minecraft:block",
   "pools": [
     {
-      "bonus_rolls": 0.0,
+      "bonus_rolls": 0,
       "entries": [
         {
           "type": "minecraft:alternatives",
@@ -26,7 +26,7 @@
                   }
                 }
               ],
-              "name": "swaggermod:radium"
+              "name": "swaggermod:deepslate_radium_ore"
             },
             {
               "type": "minecraft:item",
@@ -45,7 +45,7 @@
           ]
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ],
   "random_sequence": "swaggermod:blocks/deepslate_radium_ore"
