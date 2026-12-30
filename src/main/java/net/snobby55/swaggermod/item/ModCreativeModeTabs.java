@@ -24,6 +24,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.RADIUM);
                         output.accept(ModItems.GLOGNUT);
 
+                        output.accept(ModItems.WAND);
+
                     }).build());
 
     public static final Supplier<CreativeModeTab> SWAGGER_BLOCK_TAB = CREATIVE_MODE_TAB.register( "swagger_blocks_tab",
@@ -34,6 +36,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.RADIUM_ORE);
                         output.accept(ModBlocks.RADIUM_BLOCK);
                         output.accept(ModBlocks.DEEPSLATE_RADIUM_ORE);
+                        output.accept(ModBlocks.MAGIC_BLOCK);
 
                     }).build());
 

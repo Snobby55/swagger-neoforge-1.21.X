@@ -88,6 +88,15 @@ public class SwaggerMod {
             event.accept(ModBlocks.RADIUM_ORE);
             event.accept(ModBlocks.DEEPSLATE_RADIUM_ORE);
         }
+
+        if(event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+            event.accept(ModItems.WAND);
+
+        }
+
+        if(event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
+            event.accept(ModBlocks.MAGIC_BLOCK);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

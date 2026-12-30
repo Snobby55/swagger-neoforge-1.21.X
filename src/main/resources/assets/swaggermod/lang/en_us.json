@@ -1,10 +1,12 @@
 {
   "item.swaggermod.radium": "Radium",
   "item.swaggermod.glognut": "Thorn Glognut",
+  "item.swaggermod.stellar_wand": "Stellar Wand",
 
   "block.swaggermod.radium_block": "Block of Radium",
   "block.swaggermod.radium_ore": "Radium Ore",
   "block.swaggermod.deepslate_radium_ore": "Deepslate Radium Ore",
+  "block.swaggermod.magic_block": "Magic Block",
 
   "trim_material.swaggermod.radium" : "Radium Material",
 

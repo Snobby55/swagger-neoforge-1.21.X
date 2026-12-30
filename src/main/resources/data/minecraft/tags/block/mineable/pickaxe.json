@@ -3,6 +3,7 @@
   "values": [
     "swaggermod:radium_ore",
     "swaggermod:deepslate_radium_ore",
-    "swaggermod:radium_block"
+    "swaggermod:radium_block",
+    "swaggermod:magic_block"
   ]
 }

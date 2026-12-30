@@ -11,6 +11,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.snobby55.swaggermod.SwaggerMod;
+import net.snobby55.swaggermod.block.custom.MagicBlock;
 import net.snobby55.swaggermod.item.ModItems;
 
 import java.util.function.Supplier;
@@ -30,6 +31,10 @@ public class ModBlocks {
     public static final DeferredBlock<Block> DEEPSLATE_RADIUM_ORE = registerBlock("deepslate_radium_ore",
             () -> new DropExperienceBlock(UniformInt.of(3, 6),
                     BlockBehaviour.Properties.of().strength(4.5f, 2f).requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    public static final DeferredBlock<Block> MAGIC_BLOCK = registerBlock("magic_block",
+            () -> new MagicBlock(BlockBehaviour.Properties.of()
+                    .strength(4.5f, 2f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST_CLUSTER)));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);
